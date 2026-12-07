@@ -8,6 +8,16 @@ Added a storefront quality guide for product cards, clear pet information, acces
 - [ ] Add descriptive text to meaningful images and accessible labels to controls.
 - [ ] Verify layouts at mobile, tablet, and desktop widths.
 - [ ] Check keyboard navigation, visible focus states, and color contrast.
-- [ ] Validate links, forms, and interactive states in the browser.
-- [ ] Optimize images and avoid loading unnecessary assets.
-- [ ] Update this guide when the project structure or features change.
+- [ ] Validate links, forms, and information before publishing.
+
+## Follow-up
+
+- Keep product details accurate and easy to compare.
+- Make contact and inquiry actions clear.
+- Optimize image sizes for faster loading.
+
+## Review update — 2026-12-07
+
+- Recheck product information consistency and image alternatives.
+- Review mobile navigation, focus visibility, and inquiry flow.
+- Confirm that pricing and availability labels are clear.
