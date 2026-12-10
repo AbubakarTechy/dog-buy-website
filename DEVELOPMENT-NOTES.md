@@ -21,3 +21,9 @@ Added a storefront quality guide for product cards, clear pet information, acces
 - Recheck product information consistency and image alternatives.
 - Review mobile navigation, focus visibility, and inquiry flow.
 - Confirm that pricing and availability labels are clear.
+
+
+## Review update — 2026-12-10
+- [ ] Show clear pet details, including age and relevant care information, before inquiry.
+- [ ] Make inquiry actions descriptive and avoid requesting unnecessary personal data.
+- [ ] Check that product or pet cards remain readable without image loading.
